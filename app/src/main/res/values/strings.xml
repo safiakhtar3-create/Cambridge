@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">CamBridge</string>
+    <string name="home_subtitle">Turn two phones into one wireless camera</string>
+    <string name="role_camera_title">This Phone Has Camera</string>
+    <string name="role_camera_desc">Share this phone\'s camera so your other phone can open and control it</string>
+    <string name="role_viewer_title">This Phone Has NO Camera</string>
+    <string name="role_viewer_desc">Open and view the camera from your other phone wirelessly</string>
+    <string name="same_wifi_tip">Connect both phones over the same Wi-Fi, Hotspot, or Bluetooth</string>
+    <string name="cd_app_logo">CamBridge logo</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_shutter">Capture photo</string>
+    <string name="cd_switch_camera">Switch front or back camera</string>
+    <string name="cd_toggle_flash">Toggle flash</string>
+    <string name="cd_close_camera">Close camera</string>
+    <string name="cd_open_camera">Open camera</string>
+    <string name="cd_last_photo">View captured photos</string>
+    <string name="cd_share_photo">Share photo</string>
+    <string name="cd_refresh_devices">Refresh nearby camera phones</string>
+</resources>
